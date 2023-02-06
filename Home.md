@@ -5,7 +5,7 @@
 
 * [Italics and Bold](https://github.com/AzadeganFreedom/Studieteknik/wiki/Italics-and-Bolds)
 * [Headers](https://github.com/AzadeganFreedom/Studieteknik/wiki/Headers)
-* ![Links]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (6).png")
+* [Links](https://github.com/AzadeganFreedom/Studieteknik/wiki/Links)
 * ![Images]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (7).png")
 * ![Blockquotes]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (8).png")
 * ![Lists]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (9).png")
