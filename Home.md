@@ -9,4 +9,4 @@
 * [Images](https://github.com/AzadeganFreedom/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/AzadeganFreedom/Studieteknik/wiki/Blockquotes)
 * [Links](https://github.com/AzadeganFreedom/Studieteknik/wiki/Lists)
-* ![Paragraphs]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (10).png")
+* [Paragraphs](https://github.com/AzadeganFreedom/Studieteknik/wiki/Paragraphs)
