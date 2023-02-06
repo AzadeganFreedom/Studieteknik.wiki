@@ -4,7 +4,7 @@
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bold](https://github.com/AzadeganFreedom/Studieteknik/wiki/Italics-and-Bolds)
-* ![Headers]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (5).png")
+* [Headers](https://github.com/AzadeganFreedom/Studieteknik/wiki/Headers)
 * ![Links]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (6).png")
 * ![Images]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (7).png")
 * ![Blockquotes]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (8).png")
