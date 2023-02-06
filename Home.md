@@ -8,5 +8,5 @@
 * [Links](https://github.com/AzadeganFreedom/Studieteknik/wiki/Links)
 * [Images](https://github.com/AzadeganFreedom/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/AzadeganFreedom/Studieteknik/wiki/Blockquotes)
-* ![Lists]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (9).png")
+* [Links](https://github.com/AzadeganFreedom/Studieteknik/wiki/Lists)
 * ![Paragraphs]("C:\Users\45429\Pictures\Screenshots\Skærmbillede (10).png")
