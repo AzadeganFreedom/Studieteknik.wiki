@@ -12,3 +12,11 @@
 * [Paragraphs](https://github.com/AzadeganFreedom/Studieteknik/wiki/Paragraphs)
 
 [My board](https://github.com/users/AzadeganFreedom/projects/1/views/1)
+
+Softwareudviklingsmodeller: 
+
+* Besvar her
+
+User story for søgemaskinen for H1
+
+* Besvar her
