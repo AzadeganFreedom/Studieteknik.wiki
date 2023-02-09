@@ -1,6 +1,6 @@
 # Studieteknik
 
-### [Se målpind](https://github.com/AzadeganFreedom/Studieteknik.wiki.git)
+### [Se målpind](https://github.com/AzadeganFreedom/Studieteknik/wiki/M%C3%A5lpind)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bold](https://github.com/AzadeganFreedom/Studieteknik/wiki/Italics-and-Bolds)
