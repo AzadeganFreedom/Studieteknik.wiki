@@ -17,6 +17,12 @@ Softwareudviklingsmodeller:
 
 * Besvar her
 
-User story for søgemaskinen for H1
+User story for søgemaskinen for H1:
 
 * Besvar her
+
+Søgemaskine App (Wirframe, Mockup, Use Case: 
+
+* Wirefram
+* Mockup 
+* Use Case
