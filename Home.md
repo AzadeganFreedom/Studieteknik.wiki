@@ -25,4 +25,4 @@ Søgemaskine App (Wirframe, Mockup, Use Case:
 
 * [Wireframe](https://github.com/AzadeganFreedom/Studieteknik/wiki/Wireframe)
 * [Mockup](https://github.com/AzadeganFreedom/Studieteknik/wiki/Mockup) 
-* Use Case
+* [Use Case](https://github.com/AzadeganFreedom/Studieteknik/wiki/Use-Case)
