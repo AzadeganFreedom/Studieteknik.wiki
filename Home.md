@@ -23,6 +23,6 @@ User story for søgemaskinen for H1:
 
 Søgemaskine App (Wirframe, Mockup, Use Case: 
 
-* Wirefram
+* [Wireframe](https://github.com/AzadeganFreedom/Studieteknik/wiki/Wireframe)
 * [Mockup](https://github.com/AzadeganFreedom/Studieteknik/wiki/Mockup) 
 * Use Case
