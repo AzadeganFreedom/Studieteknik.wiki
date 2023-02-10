@@ -19,9 +19,9 @@ Softwareudviklingsmodeller:
 
 User story for søgemaskinen for H1:
 
-* User Story
+* [User Story](https://github.com/AzadeganFreedom/Studieteknik/wiki/User-Story)
 
-Søgemaskine App (Wirframe, Mockup, Use Case: 
+Søgemaskine App (Wirframe, Mockup, Use Case): 
 
 * [Wireframe](https://github.com/AzadeganFreedom/Studieteknik/wiki/Wireframe)
 * [Mockup](https://github.com/AzadeganFreedom/Studieteknik/wiki/Mockup) 
