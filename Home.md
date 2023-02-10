@@ -19,7 +19,7 @@ Softwareudviklingsmodeller:
 
 User story for søgemaskinen for H1:
 
-* Besvar her
+* User Story
 
 Søgemaskine App (Wirframe, Mockup, Use Case: 
 
