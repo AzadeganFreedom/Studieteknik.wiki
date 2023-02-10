@@ -1,4 +1,4 @@
-Søgemaskine:
+**Søgemaskine:**
 
 Man starter ved systemets Hovedmenu, hvor brugeren får 3 valgmuligheder. Tryk 1 for at søge på fag, Tryk 2 for at søge på lærer, og Tryk 3 for at søge på elev. 
 
