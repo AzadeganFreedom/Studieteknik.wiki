@@ -13,15 +13,15 @@
 
 [My board](https://github.com/users/AzadeganFreedom/projects/1/views/1)
 
-Softwareudviklingsmodeller: 
+**Softwareudviklingsmodeller: **
 
 * [3 udviklings scenarioer:](https://github.com/AzadeganFreedom/Studieteknik/wiki/3-udviklings-scenarioer:)
 
-User story for søgemaskinen for H1:
+**User story for søgemaskinen for H1:**
 
 * [User Story](https://github.com/AzadeganFreedom/Studieteknik/wiki/User-Story)
 
-Søgemaskine App (Wirframe, Mockup, Use Case): 
+**Søgemaskine App (Wirframe, Mockup, Use Case): **
 
 * [Wireframe](https://github.com/AzadeganFreedom/Studieteknik/wiki/Wireframe)
 * [Mockup](https://github.com/AzadeganFreedom/Studieteknik/wiki/Mockup) 
