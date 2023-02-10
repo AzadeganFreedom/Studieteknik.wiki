@@ -15,7 +15,7 @@
 
 Softwareudviklingsmodeller: 
 
-* Besvar her
+* [3 udviklings scenarier](https://github.com/AzadeganFreedom/Studieteknik/wiki/3-udviklings-scenarioer:)
 
 User story for søgemaskinen for H1:
 
