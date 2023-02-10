@@ -1,1 +1,0 @@
-![Skærmbillede (14)]("C:\Users\45429\Pictures\Screenshots\.png")
